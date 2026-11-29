@@ -41,3 +41,7 @@ I've been building scalable, secure applications for 3+ years. At **AZM** I buil
 ## 🎓 Education
 
 **B.Sc. Business Information Systems**, Assiut University (2024). GPA 3.63, graded Excellent.
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-yasser-4113b1245/)
